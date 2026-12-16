@@ -1,0 +1,5 @@
+Written offer for source code (ros2_airlock 1.33.0).
+
+Husarion sp. z o.o. offers to any third party a complete machine-readable copy of the corresponding source code of every component under the GPL, the LGPL, the EPL, the MPL or a similar copyleft licence that this release contains, listed in ATTRIBUTION.md under "Components under a copyleft licence", at the exact versions the release's SBOM names, on a medium customarily used for software interchange, for no more than the cost of performing the distribution. To ask for it, write to security@husarion.com and name the release and the image or file. The licence inventory of every release and the sources Husarion has archived are public at https://github.com/husarion/ros2-airlock-oss (the archive: https://github.com/husarion/ros2-airlock-oss/releases/tag/source-offer).
+
+ros2_airlock 1.33.0 was released on 2026-12-15. This offer is valid for three years from that release date, or for as long as Husarion supports that release, whichever is longer.

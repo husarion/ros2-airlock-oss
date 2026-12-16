@@ -1,0 +1,748 @@
+component,version,kind,licence,copyleft,in
+acl,2.3.1-1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+acl,2.3.2-1build1.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+acl,2.3.2-2,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+adduser,3.118ubuntu5,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+adduser,3.137ubuntu1,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+adduser,3.153ubuntu1,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+apt,2.4.15ubuntu0.1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+apt,2.8.4ubuntu0.1,deb,GPL-2.0-or-later AND GPL-2.0-only AND BSD-3-Clause AND MIT,strong,jazzy-amd64 jazzy-arm64
+apt,3.2.1ubuntu0.1,deb,GPL-2.0-or-later AND (GPL-2.0-or-later AND curl) AND BSD-3-Clause AND MIT,strong,lyrical-amd64 lyrical-arm64
+base-files,12ubuntu4.7,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+base-files,13ubuntu10.5,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+base-files,14ubuntu6.3,deb,GPL-2.0-or-later AND verbatim,strong,lyrical-amd64 lyrical-arm64
+base-passwd,3.5.52build1,deb,GPL-2.0-only AND LicenseRef-public-domain,strong,humble-amd64 humble-arm64
+base-passwd,3.6.3build1,deb,GPL-2.0-only AND LicenseRef-public-domain,strong,jazzy-amd64 jazzy-arm64
+base-passwd,3.6.8,deb,GPL-2.0-only AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+bash,5.1-6ubuntu1.1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+bash,5.2.21-2ubuntu4,deb,GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND GPL-2.0-or-later AND GFDL-NIV-1.3 AND Latex2e AND (BSD-4-clause-UC AND MIT-like) AND LicenseRef-permissive,strong,jazzy-amd64 jazzy-arm64
+bash,5.3-2ubuntu1,deb,GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND GPL-2.0-or-later AND GFDL-NIV-1.3 AND Latex2e AND (BSD-4-clause-UC AND MIT-like) AND LicenseRef-permissive,strong,lyrical-amd64 lyrical-arm64
+binutils,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+binutils,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+binutils,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+binutils-aarch64-linux-gnu,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-arm64
+binutils-aarch64-linux-gnu,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-arm64
+binutils-aarch64-linux-gnu,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-arm64
+binutils-common,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+binutils-common,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+binutils-common,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+binutils-x86-64-linux-gnu,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64
+binutils-x86-64-linux-gnu,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64
+binutils-x86-64-linux-gnu,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64
+bsdutils,1:2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+bsdutils,1:2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+bsdutils,1:2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+build-essential,12.10ubuntu1,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+build-essential,12.12ubuntu2.26.04.2,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+build-essential,12.9ubuntu3,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+ca-certificates,20260816ubuntu0.22.04.2,deb,GPL-2.0-or-later AND MPL-2.0,strong,humble-amd64 humble-arm64
+ca-certificates,20260816ubuntu0.24.04.2,deb,GPL-2.0-or-later AND MPL-2.0,strong,jazzy-amd64 jazzy-arm64
+ca-certificates,20260816ubuntu0.26.04.2,deb,GPL-2.0-or-later AND MPL-2.0,strong,lyrical-amd64 lyrical-arm64
+cbindgen,0.29.2,cargo,MPL-2.0,weak,humble-amd64 humble-arm64 jazzy-amd64 jazzy-arm64 lyrical-amd64 lyrical-arm64
+cmake,3.22.1-1ubuntu1.22.04.2,deb,BSD-3-Clause AND GPL-3+with_exception AND GPL-2+with_exception AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause AND ISC AND MIT AND BSD-4-Clause AND BSD-0-Clause AND Zlib,strong,humble-amd64 humble-arm64
+cmake-data,3.22.1-1ubuntu1.22.04.2,deb,BSD-3-Clause AND GPL-3+with_exception AND GPL-2+with_exception AND Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause AND ISC AND MIT AND BSD-4-Clause AND BSD-0-Clause AND Zlib,strong,humble-amd64 humble-arm64
+coreutils,8.32-4.1ubuntu1.4,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+coreutils,9.4-3ubuntu6.3,deb,GPL-3.0-or-later AND (GPL-3.0-or-later AND BSD-4-clause-UC) AND (GPL-3.0-or-later AND ISC) AND FSFULLR AND GFDL-NIV-1.3,strong,jazzy-amd64 jazzy-arm64
+coreutils,9.5-1ubuntu2+0.0.0~ubuntu25,deb,GPL-3.0-only,strong,lyrical-amd64 lyrical-arm64
+coreutils-from-uutils,0.0.0~ubuntu25,deb,GPL-3.0-only,strong,lyrical-amd64 lyrical-arm64
+cpp,4:11.2.0-1ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+cpp,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+cpp,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+cpp-11,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+cpp-13,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+cpp-13-aarch64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-arm64
+cpp-13-x86-64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64
+cpp-15,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+cpp-15-aarch64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-arm64
+cpp-15-x86-64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64
+cpp-aarch64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-arm64
+cpp-aarch64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-arm64
+cpp-x86-64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64
+cpp-x86-64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64
+cppcheck,2.13.0-2ubuntu3,deb,GPL-3.0-or-later AND BSD-2 AND Zlib,strong,jazzy-amd64 jazzy-arm64
+cppcheck,2.19.0-3,deb,GPL-3.0-or-later AND BSD-2 AND Zlib,strong,lyrical-amd64 lyrical-arm64
+cppcheck,2.7-1,deb,GPL-3.0-or-later AND BSD-2 AND Zlib,strong,humble-amd64 humble-arm64
+curl,8.18.0-1ubuntu2.8,deb,curl AND ISC AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND FSFUL AND GPL-3.0-or-later WITH Autoconf-data exception AND FSFULLR AND GPL-2.0-or-later WITH Libtool exception AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,lyrical-amd64 lyrical-arm64
+curl,8.5.0-2ubuntu10.16,deb,curl AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND GPL-2.0-or-later WITH Libtool exception AND BSD-3-Clause AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,jazzy-amd64 jazzy-arm64
+dash,0.5.11+git20210903+057cd650a4ed-3build1,deb,BSD-3-Clause AND FSFULLR AND FSFUL AND MIT AND BSD-3-Clause AND LicenseRef-public-domain AND BSD-3-Clause AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+dash,0.5.12-12ubuntu3,deb,BSD-3-Clause AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+dash,0.5.12-6ubuntu5,deb,BSD-3-Clause AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+debianutils,5.17build1,deb,GPL-2.0-or-later AND LicenseRef-public-domain AND SMAIL-GPL,strong,jazzy-amd64 jazzy-arm64
+debianutils,5.23.2build1,deb,GPL-2.0-or-later AND LicenseRef-public-domain AND SMAIL-GPL,strong,lyrical-amd64 lyrical-arm64
+dh-elpa-helper,2.0.9ubuntu1,deb,GPL-3.0-or-later AND CC0-1.0,strong,humble-amd64 humble-arm64
+diffutils,1:3.10-1ubuntu0.1,deb,GPL-3.0-or-later AND FSFULLR AND (GPL-3.0-or-later AND FSFULLR) AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND GPL-3.0-or-later WITH texinfo exception AND LGPL-2.0-or-later AND GPL-2.0-or-later AND X11 AND FSFAP AND GFDL-NIV-1.3 AND LGPL-3.0-or-later AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+diffutils,1:3.12-1ubuntu0.1,deb,GPL-3.0-or-later AND FSFULLR AND (GPL-3.0-or-later AND FSFULLR) AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND GPL-3.0-or-later WITH texinfo exception AND LGPL-2.0-or-later AND GPL-2.0-or-later AND X11 AND FSFAP AND GFDL-NIV-1.3 AND LGPL-3.0-or-later AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+diffutils,1:3.8-0ubuntu2.1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+dirmngr,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+dirmngr,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+dirmngr,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+docutils-common,0.17.1+dfsg-2,deb,LicenseRef-public-domain AND LGPL-2.1-or-later AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND Python-2.1.1 AND GPL-3.0-or-later,strong,humble-amd64 humble-arm64
+docutils-common,0.20.1+dfsg-3,deb,LicenseRef-public-domain AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND Python-2.1.1 AND GPL-3.0-or-later AND (MIT AND BSD-2-Clause),strong,jazzy-amd64 jazzy-arm64
+docutils-common,0.22.4+dfsg-1,deb,LicenseRef-public-domain AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND CC0-1.0 AND 0BSD AND GPL-3.0-or-later AND (MIT AND BSD-2-Clause),strong,lyrical-amd64 lyrical-arm64
+dpkg,1.21.1ubuntu2.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND BSD-2-Clause AND public-domain-s-s-d AND public-domain-md5,strong,humble-amd64 humble-arm64
+dpkg,1.22.6ubuntu6.6,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,jazzy-amd64 jazzy-arm64
+dpkg,1.23.7ubuntu1,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,lyrical-amd64 lyrical-arm64
+dpkg-dev,1.21.1ubuntu2.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND BSD-2-Clause AND public-domain-s-s-d AND public-domain-md5,strong,humble-amd64 humble-arm64
+dpkg-dev,1.22.6ubuntu6.6,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,jazzy-amd64 jazzy-arm64
+dpkg-dev,1.23.7ubuntu1,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,lyrical-amd64 lyrical-arm64
+e2fsprogs,1.46.5-2ubuntu1.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+e2fsprogs,1.47.0-2.4~exp1ubuntu4.1,deb,GPL-2.0-only AND LGPL-2.0-only AND BSD-3-Clause AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,jazzy-amd64 jazzy-arm64
+e2fsprogs,1.47.2-3ubuntu4,deb,GPL-2.0-only AND MIT AND BSD-3-Clause-Variant AND BSD-3-Clause AND BSD-4-Clause-CMU AND LGPL-2.0-only AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,lyrical-amd64 lyrical-arm64
+findutils,4.10.0-3build2,deb,GFDL-NIV-1.3+ AND GPL-3.0-or-later AND FSFAP AND GFDL-NIV-1.3+ AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND FSFULLR AND GPL-2.0-or-later AND X11 AND LicenseRef-public-domain AND LGPL-2.1-or-later AND GPL WITH automake exception AND LGPL-2.0-or-later AND LGPL-3.0-or-later AND BSD-3-Clause AND GPL-3.0-or-later WITH Bison-2.2 exception AND LGPL-3.0-only AND FSFULLR AND ISC AND BSD-3-Clause AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+findutils,4.8.0-1ubuntu3,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+findutils,4.9.0-5build1,deb,GFDL-NIV-1.3+ AND GPL-3.0-or-later AND FSFAP AND GPL-3.0-or-later WITH Autoconf-data exception AND FSFULLR AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-2.0-or-later AND X11 AND LicenseRef-public-domain AND GPL WITH automake exception AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND LGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-2.2 exception AND LGPL-3.0-only AND LGPL-2.1-or-later,strong,jazzy-amd64 jazzy-arm64
+g++,4:11.2.0-1ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+g++,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+g++,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+g++-11,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+g++-13,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+g++-13-aarch64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-arm64
+g++-13-x86-64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64
+g++-15,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+g++-15-aarch64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-arm64
+g++-15-x86-64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64
+g++-aarch64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-arm64
+g++-aarch64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-arm64
+g++-x86-64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64
+g++-x86-64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64
+gcc,4:11.2.0-1ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+gcc,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+gcc,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+gcc-11,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+gcc-11-base,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+gcc-12-base,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+gcc-13,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+gcc-13-aarch64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-arm64
+gcc-13-base,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+gcc-13-x86-64-linux-gnu,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64
+gcc-14-base,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+gcc-15,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+gcc-15-aarch64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-arm64
+gcc-15-base,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+gcc-15-x86-64-linux-gnu,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64
+gcc-16-base,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+gcc-aarch64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-arm64
+gcc-aarch64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-arm64
+gcc-x86-64-linux-gnu,4:13.2.0-7ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64
+gcc-x86-64-linux-gnu,4:15.2.0-5ubuntu1,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,lyrical-amd64
+git,1:2.34.1-1ubuntu1.18,deb,GPL-2.0-only AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc AND Apache-2.0,strong,humble-amd64 humble-arm64
+git,1:2.43.0-1ubuntu7.4,deb,GPL-2.0-only AND BSD-3-Clause AND Zlib AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc AND Apache-2.0,strong,jazzy-amd64 jazzy-arm64
+git,1:2.53.0-1ubuntu1.1,deb,GPL-2.0-only AND BSD-3-Clause AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc,strong,lyrical-amd64 lyrical-arm64
+git-man,1:2.34.1-1ubuntu1.18,deb,GPL-2.0-only AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc AND Apache-2.0,strong,humble-amd64 humble-arm64
+git-man,1:2.43.0-1ubuntu7.4,deb,GPL-2.0-only AND BSD-3-Clause AND Zlib AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc AND Apache-2.0,strong,jazzy-amd64 jazzy-arm64
+git-man,1:2.53.0-1ubuntu1.1,deb,GPL-2.0-only AND BSD-3-Clause AND LGPL-2.1-or-later AND EDL-1.0 AND GPL-2.0-or-later AND MIT AND Artistic-1 AND ISC AND mingw-runtime AND Boost AND dlmalloc,strong,lyrical-amd64 lyrical-arm64
+gnu-coreutils,9.7-3ubuntu2.1,deb,GPL-3.0-or-later AND (GPL-3.0-or-later AND BSD-4-clause-UC) AND (GPL-3.0-or-later AND ISC) AND FSFULLR AND GFDL-NIV-1.3,strong,lyrical-amd64 lyrical-arm64
+gnupg,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gnupg,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gnupg,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gnupg-l10n,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gnupg-utils,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gnupg-utils,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gnupg2,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gnupg2,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gnupg2,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gpg,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpg,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gpg,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gpg-agent,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpg-agent,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gpg-agent,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gpg-wks-client,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpg-wks-server,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpgconf,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpgconf,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gpgconf,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gpgsm,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpgsm,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gpgsm,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+gpgv,2.2.27-3ubuntu2.5,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,humble-amd64 humble-arm64
+gpgv,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+gpgv,2.4.8-4ubuntu3.1,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,lyrical-amd64 lyrical-arm64
+graphviz,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+graphviz,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+graphviz,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+grep,3.11-4build1,deb,GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+grep,3.12-1,deb,GPL-3.0-or-later AND FSFAP AND FSFAP AND FSFUL AND FSFULLR AND LGPL AND X11 AND ISC AND BSD-3-Clause AND GFDL-1.3+ AND LicenseRef-public-domain AND GPL AND LGPL-2.0-or-later AND GPL-2.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later,strong,lyrical-amd64 lyrical-arm64
+grep,3.7-1build1,deb,GPL-3.0-or-later,strong,humble-amd64 humble-arm64
+gzip,1.10-4ubuntu4.2,deb,GPL-3.0-or-later AND GFDL-1.3+-no-invariant AND FSF-manpages,strong,humble-amd64 humble-arm64
+gzip,1.12-1ubuntu3.2,deb,GPL-3.0-or-later AND GFDL-1.3+-no-invariant AND FSF-manpages,strong,jazzy-amd64 jazzy-arm64
+gzip,1.14-1~exp2ubuntu1.1,deb,GPL-3.0-or-later AND GFDL-1.3+-no-invariant AND FSF-manpages,strong,lyrical-amd64 lyrical-arm64
+hostname,3.23+nmu2ubuntu2,deb,GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+hostname,3.23ubuntu2,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+hostname,3.25build1,deb,GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+init-system-helpers,1.62,deb,BSD-3-Clause AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+init-system-helpers,1.66ubuntu1,deb,BSD-3-Clause AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+init-system-helpers,1.69,deb,BSD-3-Clause AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+keyboxd,2.4.4-2ubuntu17.6,deb,GPL-3.0-or-later AND LicenseRef-permissive AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND MIT AND BSD-3-Clause AND LGPL-3.0-or-later AND RFC-Reference AND TinySCHEME,strong,jazzy-amd64 jazzy-arm64
+libacl1,2.3.1-1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libacl1,2.3.2-1build1.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libacl1,2.3.2-2,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libacl1-dev,2.3.1-1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libacl1-dev,2.3.2-1build1.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libacl1-dev,2.3.2-2,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libann0,1.1.2+doc-7build1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libann0,1.1.2+doc-9build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libapparmor1,4.0.1really4.0.1-0ubuntu0.24.04.9,deb,GPL-2.0-or-later AND BSD-3-Clause AND LGPL-2.1-or-later AND GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+libapparmor1,5.0.2-0ubuntu1~26.04.1,deb,GPL-2.0-or-later AND BSD-3-Clause AND LGPL-2.1-or-later AND GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+libapt-pkg6.0,2.4.15ubuntu0.1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libapt-pkg6.0t64,2.8.4ubuntu0.1,deb,GPL-2.0-or-later AND GPL-2.0-only AND BSD-3-Clause AND MIT,strong,jazzy-amd64 jazzy-arm64
+libapt-pkg7.0,3.2.1ubuntu0.1,deb,GPL-2.0-or-later AND (GPL-2.0-or-later AND curl) AND BSD-3-Clause AND MIT,strong,lyrical-amd64 lyrical-arm64
+libasan6,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libasan8,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libasan8,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libassuan0,2.5.5-1build1,deb,LGPL-2.1-or-later AND GAP~FSF AND LGPL-3.0-or-later AND GPL-2.0-or-later WITH libtool exception AND GPL-3.0-or-later AND GAP AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libassuan0,2.5.6-1build1,deb,LGPL-2.1-or-later AND GAP~FSF AND LGPL-3.0-or-later AND GPL-2.0-or-later WITH libtool exception AND GPL-3.0-or-later AND GAP AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libassuan9,3.0.2-2build1,deb,LGPL-2.1-or-later AND FSFULLR AND FSFULLRWD AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND X11 AND GPL-2.0-or-later WITH Libtool exception AND GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-only AND GPL-2.with.nonstandard.Autoconf-data.exception AND GPL-3.0-or-later WITH Autoconf-2.0~Archive exception,strong,lyrical-amd64 lyrical-arm64
+libatomic1,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libatomic1,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libatomic1,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libattr1,1:2.5.1-1ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libattr1,1:2.5.2-1ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libattr1,1:2.5.2-4ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libattr1-dev,1:2.5.1-1ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libattr1-dev,1:2.5.2-1ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libattr1-dev,1:2.5.2-4ubuntu0.1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libaudit-common,1:3.0.7-1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,humble-amd64 humble-arm64
+libaudit-common,1:3.1.2-2.1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,jazzy-amd64 jazzy-arm64
+libaudit-common,1:4.1.2-1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,lyrical-amd64 lyrical-arm64
+libaudit1,1:3.0.7-1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,humble-amd64 humble-arm64
+libaudit1,1:3.1.2-2.1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,jazzy-amd64 jazzy-arm64
+libaudit1,1:4.1.2-1ubuntu0.1,deb,GPL-2.0-only AND LGPL-2.1-only,strong,lyrical-amd64 lyrical-arm64
+libbinutils,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libbinutils,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libbinutils,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libblkid1,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+libblkid1,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libblkid1,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libbullet-dev,3.06+dfsg-4build2,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,humble-amd64 humble-arm64
+libbullet-dev,3.24+dfsg-2.1build1,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,jazzy-amd64 jazzy-arm64
+libbullet-dev,3.24+dfsg-5,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,lyrical-amd64 lyrical-arm64
+libbullet3.06,3.06+dfsg-4build2,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,humble-amd64 humble-arm64
+libbullet3.24t64,3.24+dfsg-2.1build1,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,jazzy-amd64 jazzy-arm64
+libbullet3.24t64,3.24+dfsg-5,deb,Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND GPL-2.0-or-later AND BSL-1.0 AND GNU-All-Permissive-License AND (Zlib AND Elsevier-CDROM-License),strong,lyrical-amd64 lyrical-arm64
+libc-bin,2.35-0ubuntu3.18,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libc-bin,2.39-0ubuntu8.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libc-bin,2.43-2ubuntu2.7,deb,LGPL-2.1-or-later AND GFDL-1.3 AND LGPL-2.0-or-later AND LGPL-2.1+-with-link-exception AND LGPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2+-with-link-exception AND (LGPL-2.1-or-later AND GPL-2.0-only) AND GPL-3.0-or-later AND FSFAP AND Carnegie AND (Carnegie AND LGPL-2.1-or-later) AND (Inner-Net AND LGPL-2.1-or-later) AND MIT-like-Lord AND BSD-like-Spencer AND PCRE AND BSD-3-clause-Carnegie AND Unicode-DFS-2016 AND BSL-1.0 AND SunPro AND (LGPL-2.1-or-later AND SunPro) AND CORE-MATH AND BSD-3-clause-Berkeley AND (BSD-3-clause-Berkeley AND BSD-3-clause-WIDE) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later) AND BSD-2-Clause AND BSD-3-clause-Oracle AND (BSD-3-clause-Berkeley AND DEC) AND (BSD-3-clause-Berkeley AND DEC AND IBM AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND DEC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND ISC) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later AND Univ-Coimbra) AND (IBM AND ISC) AND ISC AND (ISC AND LGPL-2.1-or-later) AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+libc-dev-bin,2.35-0ubuntu3.18,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libc-dev-bin,2.39-0ubuntu8.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libc-dev-bin,2.43-2ubuntu2.7,deb,LGPL-2.1-or-later AND GFDL-1.3 AND LGPL-2.0-or-later AND LGPL-2.1+-with-link-exception AND LGPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2+-with-link-exception AND (LGPL-2.1-or-later AND GPL-2.0-only) AND GPL-3.0-or-later AND FSFAP AND Carnegie AND (Carnegie AND LGPL-2.1-or-later) AND (Inner-Net AND LGPL-2.1-or-later) AND MIT-like-Lord AND BSD-like-Spencer AND PCRE AND BSD-3-clause-Carnegie AND Unicode-DFS-2016 AND BSL-1.0 AND SunPro AND (LGPL-2.1-or-later AND SunPro) AND CORE-MATH AND BSD-3-clause-Berkeley AND (BSD-3-clause-Berkeley AND BSD-3-clause-WIDE) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later) AND BSD-2-Clause AND BSD-3-clause-Oracle AND (BSD-3-clause-Berkeley AND DEC) AND (BSD-3-clause-Berkeley AND DEC AND IBM AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND DEC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND ISC) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later AND Univ-Coimbra) AND (IBM AND ISC) AND ISC AND (ISC AND LGPL-2.1-or-later) AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+libc-gconv-modules-extra,2.43-2ubuntu2.7,deb,LGPL-2.1-or-later AND GFDL-1.3 AND LGPL-2.0-or-later AND LGPL-2.1+-with-link-exception AND LGPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2+-with-link-exception AND (LGPL-2.1-or-later AND GPL-2.0-only) AND GPL-3.0-or-later AND FSFAP AND Carnegie AND (Carnegie AND LGPL-2.1-or-later) AND (Inner-Net AND LGPL-2.1-or-later) AND MIT-like-Lord AND BSD-like-Spencer AND PCRE AND BSD-3-clause-Carnegie AND Unicode-DFS-2016 AND BSL-1.0 AND SunPro AND (LGPL-2.1-or-later AND SunPro) AND CORE-MATH AND BSD-3-clause-Berkeley AND (BSD-3-clause-Berkeley AND BSD-3-clause-WIDE) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later) AND BSD-2-Clause AND BSD-3-clause-Oracle AND (BSD-3-clause-Berkeley AND DEC) AND (BSD-3-clause-Berkeley AND DEC AND IBM AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND DEC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND ISC) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later AND Univ-Coimbra) AND (IBM AND ISC) AND ISC AND (ISC AND LGPL-2.1-or-later) AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+libc6,2.35-0ubuntu3.18,deb,LGPL-2.1-or-later AND BSD-3-Clause,weak,humble-amd64 humble-arm64
+libc6,2.39-0ubuntu8.12,deb,LGPL-2.1-or-later AND BSD-3-Clause,weak,jazzy-amd64 jazzy-arm64
+libc6,2.43-2ubuntu2.7,deb,LGPL-2.1-or-later AND BSD-3-Clause,weak,lyrical-amd64 lyrical-arm64
+libc6-dev,2.35-0ubuntu3.18,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libc6-dev,2.39-0ubuntu8.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libc6-dev,2.43-2ubuntu2.7,deb,LGPL-2.1-or-later AND GFDL-1.3 AND LGPL-2.0-or-later AND LGPL-2.1+-with-link-exception AND LGPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2+-with-link-exception AND (LGPL-2.1-or-later AND GPL-2.0-only) AND GPL-3.0-or-later AND FSFAP AND Carnegie AND (Carnegie AND LGPL-2.1-or-later) AND (Inner-Net AND LGPL-2.1-or-later) AND MIT-like-Lord AND BSD-like-Spencer AND PCRE AND BSD-3-clause-Carnegie AND Unicode-DFS-2016 AND BSL-1.0 AND SunPro AND (LGPL-2.1-or-later AND SunPro) AND CORE-MATH AND BSD-3-clause-Berkeley AND (BSD-3-clause-Berkeley AND BSD-3-clause-WIDE) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later) AND BSD-2-Clause AND BSD-3-clause-Oracle AND (BSD-3-clause-Berkeley AND DEC) AND (BSD-3-clause-Berkeley AND DEC AND IBM AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC) AND (BSD-3-clause-Berkeley AND DEC AND ISC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND DEC AND LGPL-2.1-or-later) AND (BSD-3-clause-Berkeley AND ISC) AND (BSD-3-clause-Berkeley AND LGPL-2.1-or-later AND Univ-Coimbra) AND (IBM AND ISC) AND ISC AND (ISC AND LGPL-2.1-or-later) AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+libcairo2,1.16.0-5ubuntu2.1,deb,LGPL-2.1-or-later AND HPND-sell-variant,weak,humble-amd64 humble-arm64
+libcairo2,1.18.0-3build1,deb,LGPL-2.1-or-later AND HPND-sell-variant,weak,jazzy-amd64 jazzy-arm64
+libcairo2,1.18.4-3,deb,LGPL-2.1-or-later AND HPND-sell-variant,weak,lyrical-amd64 lyrical-arm64
+libcap-ng0,0.7.9-2.2build3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libcap-ng0,0.8.4-2build2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libcap-ng0,0.8.5-4build5,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libcc1-0,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libcc1-0,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libcc1-0,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libcdt5,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+libcdt5,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libcdt6,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libcgraph6,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+libcgraph6,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libcgraph8,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libcom-err2,1.47.0-2.4~exp1ubuntu4.1,deb,GPL-2.0-only AND LGPL-2.0-only AND BSD-3-Clause AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,jazzy-amd64 jazzy-arm64
+libcom-err2,1.47.2-3ubuntu4,deb,GPL-2.0-only AND MIT AND BSD-3-Clause-Variant AND BSD-3-Clause AND BSD-4-Clause-CMU AND LGPL-2.0-only AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,lyrical-amd64 lyrical-arm64
+libcrypt-dev,1:4.4.27-1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libcrypt-dev,1:4.4.36-4build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libcrypt-dev,1:4.5.1-1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libcrypt1,1:4.4.27-1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libcrypt1,1:4.4.36-4build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libcrypt1,1:4.5.1-1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libctf-nobfd0,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libctf-nobfd0,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libctf-nobfd0,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libctf0,2.38-4ubuntu2.12,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libctf0,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libctf0,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libcurl3t64-gnutls,8.18.0-1ubuntu2.8,deb,curl AND ISC AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND FSFUL AND GPL-3.0-or-later WITH Autoconf-data exception AND FSFULLR AND GPL-2.0-or-later WITH Libtool exception AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,lyrical-amd64 lyrical-arm64
+libcurl3t64-gnutls,8.5.0-2ubuntu10.16,deb,curl AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND GPL-2.0-or-later WITH Libtool exception AND BSD-3-Clause AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,jazzy-amd64 jazzy-arm64
+libcurl4t64,8.18.0-1ubuntu2.8,deb,curl AND ISC AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND FSFUL AND GPL-3.0-or-later WITH Autoconf-data exception AND FSFULLR AND GPL-2.0-or-later WITH Libtool exception AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,lyrical-amd64 lyrical-arm64
+libcurl4t64,8.5.0-2ubuntu10.16,deb,curl AND ISC AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND GPL-2.0-or-later WITH Libtool exception AND BSD-3-Clause AND BSD-4-Clause-UC AND FSFULLR AND X11,strong,jazzy-amd64 jazzy-arm64
+libdatrie1,0.2.13-2,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libdatrie1,0.2.13-3build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libdatrie1,0.2.14-1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libdb5.3t64,5.3.28+dfsg2-10ubuntu1,deb,(Sleepycat AND BSD-3-Clause) AND BSD-3-Clause AND Ms-PL AND Artistic-1.0-Perl AND X11 AND MIT-old AND TCL-like AND BSD-3-clause-fjord AND GPL-3.0-only AND Zlib AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libdb5.3t64,5.3.28+dfsg2-7,deb,(Sleepycat AND BSD-3-Clause) AND BSD-3-Clause AND Ms-PL AND Artistic-1.0-Perl AND X11 AND MIT-old AND TCL-like AND BSD-3-clause-fjord AND GPL-3.0-only AND Zlib AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libdbus-1-3,1.12.20-2ubuntu4.1,deb,AFL-2.1 AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND BSD-3-clause-generic AND GPL-2.0-or-later AND g10-permissive,strong,humble-amd64 humble-arm64
+libdbus-1-3,1.14.10-4ubuntu4.1,deb,GPL-2.0-or-later AND GPL-2.0-or-later AND (BSD-3-Clause AND BSD-3-clause-generic) AND autoconf-archive-permissive AND FSF-unlimited-permission AND LGPL-2.1-or-later AND g10-permissive,strong,jazzy-amd64 jazzy-arm64
+libdbus-1-3,1.16.2-2ubuntu4,deb,GPL-2.0-or-later AND GPL-2.0-or-later AND (BSD-3-Clause AND BSD-3-clause-generic) AND LGPL-2.1-or-later AND g10-permissive AND MIT,strong,lyrical-amd64 lyrical-arm64
+libdpkg-perl,1.21.1ubuntu2.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND BSD-2-Clause AND public-domain-s-s-d AND public-domain-md5,strong,humble-amd64 humble-arm64
+libdpkg-perl,1.22.6ubuntu6.6,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,jazzy-amd64 jazzy-arm64
+libdpkg-perl,1.23.7ubuntu1,deb,GPL-2.0-or-later AND public-domain-s-s-d,strong,lyrical-amd64 lyrical-arm64
+libdw-dev,0.194-4,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-NIV-1.3 AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,lyrical-amd64 lyrical-arm64
+libdw1t64,0.194-4,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-NIV-1.3 AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,lyrical-amd64 lyrical-arm64
+libeigen3-dev,3.4.0-2ubuntu2,deb,MPL-2 AND LGPL-2.1-or-later AND BSD-3-Clause,weak,humble-amd64 humble-arm64
+libeigen3-dev,3.4.0-4build0.1,deb,MPL-2 AND LGPL-2.1-or-later AND BSD-3-Clause,weak,jazzy-amd64 jazzy-arm64
+libeigen3-dev,3.4.0-5,deb,MPL-2 AND LGPL-2.1-or-later AND BSD-3-Clause,weak,lyrical-amd64 lyrical-arm64
+libelf-dev,0.194-4,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-NIV-1.3 AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,lyrical-amd64 lyrical-arm64
+libelf1t64,0.194-4,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-NIV-1.3 AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,lyrical-amd64 lyrical-arm64
+libext2fs2,1.46.5-2ubuntu1.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libext2fs2t64,1.47.0-2.4~exp1ubuntu4.1,deb,GPL-2.0-only AND LGPL-2.0-only AND BSD-3-Clause AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,jazzy-amd64 jazzy-arm64
+libext2fs2t64,1.47.2-3ubuntu4,deb,GPL-2.0-only AND MIT AND BSD-3-Clause-Variant AND BSD-3-Clause AND BSD-4-Clause-CMU AND LGPL-2.0-only AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,lyrical-amd64 lyrical-arm64
+libffi8,3.4.2-4,deb,GPL-2.0-or-later AND MIT,strong,humble-amd64 humble-arm64
+libffi8,3.4.6-1build1,deb,MIT AND X11 AND GPL-2.0-or-later AND GPL-3.0-or-later AND MPL-1.1 AND LicenseRef-public-domain,strong,jazzy-amd64 jazzy-arm64
+libffi8,3.5.2-4,deb,MIT AND X11 AND GPL-2.0-or-later AND GPL-3.0-or-later AND MPL-1.1 AND LicenseRef-public-domain,strong,lyrical-amd64 lyrical-arm64
+libfreetype6,2.11.1+dfsg-1ubuntu0.4,deb,FTL AND (FTL AND MIT) AND BSD-3-Clause AND FSFAP AND GPL-3.0-or-later AND MIT AND GPL-2.0-or-later AND LicenseRef-public-domain AND BSL-1.0 AND Zlib AND OpenGroup-BSD-like,strong,humble-amd64 humble-arm64
+libfreetype6,2.13.2+dfsg-1ubuntu0.2,deb,FTL AND (FTL AND MIT) AND BSD-3-Clause AND FSFAP AND GPL-3.0-or-later AND MIT AND GPL-2.0-or-later AND LicenseRef-public-domain AND MIT-SMC AND BSL-1.0 AND MIT-Modern-Variant AND Zlib AND OpenGroup-MIT,strong,jazzy-amd64 jazzy-arm64
+libfreetype6,2.14.2+dfsg-1ubuntu0.2,deb,FTL AND (FTL AND MIT) AND BSD-3-Clause AND FSFAP AND GPL-3.0-or-later AND MIT AND GPL-2.0-or-later AND LicenseRef-public-domain AND MIT-SMC AND BSL-1.0 AND MIT-Modern-Variant AND Zlib AND OpenGroup-MIT,strong,lyrical-amd64 lyrical-arm64
+libfribidi0,1.0.13-3build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libfribidi0,1.0.16-5,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libfribidi0,1.0.8-2ubuntu3.1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libgcc-11-dev,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libgcc-13-dev,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libgcc-15-dev,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libgcrypt20,1.10.3-2ubuntu0.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libgcrypt20,1.12.0-2ubuntu1.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libgcrypt20,1.9.4-3ubuntu3.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libgd3,2.3.0-2ubuntu2.3,deb,GD AND GAP~Makefile.in AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND BSD-3-Clause AND GAP~configure AND MIT AND HPND AND XFIG AND WEBP AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libgd3,2.3.3-13ubuntu2,deb,GD AND GAP~Makefile.in AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND BSD-3-Clause AND GAP~configure AND MIT AND HPND AND XFIG AND WEBP AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libgd3,2.3.3-9ubuntu5,deb,GD AND GAP~Makefile.in AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND BSD-3-Clause AND GAP~configure AND MIT AND HPND AND XFIG AND WEBP AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libgdbm-compat4,1.23-1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,humble-amd64 humble-arm64
+libgdbm-compat4t64,1.23-5.1build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,jazzy-amd64 jazzy-arm64
+libgdbm-compat4t64,1.26-1build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,lyrical-amd64 lyrical-arm64
+libgdbm6,1.23-1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,humble-amd64 humble-arm64
+libgdbm6t64,1.23-5.1build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,jazzy-amd64 jazzy-arm64
+libgdbm6t64,1.26-1build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,lyrical-amd64 lyrical-arm64
+libgfortran5,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libgfortran5,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libgfortran5,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libglib2.0-0,2.72.4-0ubuntu2.11,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT,strong,humble-amd64 humble-arm64
+libglib2.0-0t64,2.80.0-6ubuntu3.10,deb,LGPL-2.1-or-later AND old-glib-tests AND AFL-2.0 AND Janik-permissive AND LGPL-2.0-or-later AND FSFULLR AND Iconv-PD AND CC0-1.0 AND CC0-1.0 AND (Janik-permissive AND old-glib-tests) AND Unicode-DFS-2016 AND MIT AND GPL-2.0-or-later AND LGPL-3.0-or-later AND Apache-2.0 WITH LLVM exception AND (LGPL-2.1-or-later AND Kuchling-PD AND Plumb-PD) AND bzip2-1.0.6 AND CC-BY-SA-3.0 AND cmph,strong,jazzy-amd64 jazzy-arm64
+libglib2.0-0t64,2.88.0-1ubuntu0.1,deb,LGPL-2.1-or-later AND old-glib-tests AND AFL-2.0 AND Janik-permissive AND LGPL-2.0-or-later AND CC0-1.0 AND FSFULLR AND Iconv-PD AND CC0-1.0 AND (Janik-permissive AND old-glib-tests) AND Unicode-DFS-2016 AND MIT AND GPL-2.0-or-later AND LGPL-3.0-or-later AND Apache-2.0 WITH LLVM exception AND (LGPL-2.1-or-later AND Kuchling-PD AND Plumb-PD) AND bzip2-1.0.6 AND CC-BY-SA-3.0 AND cmph,strong,lyrical-amd64 lyrical-arm64
+libgmp10,2:6.2.1+dfsg-3ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libgmp10,2:6.3.0+dfsg-2ubuntu6.1,deb,LGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,jazzy-amd64 jazzy-arm64
+libgmp10,2:6.3.0+dfsg-5ubuntu2,deb,LGPL-3.0-or-later AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2,strong,lyrical-amd64 lyrical-arm64
+libgnutls30,3.7.3-4ubuntu1.9,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND Apache-2.0 AND MIT AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libgnutls30t64,3.8.12-2ubuntu1.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND Apache-2.0 AND MIT AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libgnutls30t64,3.8.3-1.1ubuntu3.6,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND Apache-2.0 AND MIT AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libgomp1,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libgomp1,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libgomp1,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libgpg-error0,1.43-3,deb,LGPL-2.1-or-later AND BSD-3-Clause AND g10-permissive AND GPL-3.0-or-later,strong,humble-amd64 humble-arm64
+libgpg-error0,1.47-3build2.1,deb,LGPL-2.1-or-later AND BSD-3-Clause AND g10-permissive AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libgpg-error0,1.58-2,deb,LGPL-2.1-or-later AND BSD-3-Clause AND g10-permissive AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libgprofng0,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libgprofng0,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libgraphite2-3,1.3.14-11ubuntu1.1,deb,LGPL-2.1-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND Artistic-1.0-Perl AND LGPL-2.1-or-later AND custom-sil-open-font-license,weak,lyrical-amd64 lyrical-arm64
+libgraphite2-3,1.3.14-1ubuntu0.1,deb,LGPL-2.1-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND Artistic-1.0-Perl AND LGPL-2.1-or-later AND custom-sil-open-font-license,weak,humble-amd64 humble-arm64
+libgraphite2-3,1.3.14-2ubuntu0.24.04.1,deb,LGPL-2.1-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND Artistic-1.0-Perl AND LGPL-2.1-or-later AND custom-sil-open-font-license,weak,jazzy-amd64 jazzy-arm64
+libgssapi-krb5-2,1.19.2-2ubuntu0.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libgssapi-krb5-2,1.20.1-6ubuntu2.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libgssapi-krb5-2,1.22.1-2ubuntu4.1,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libgts-0.7-5,0.7.6+darcs121130-5,deb,LGPL-2.0-or-later,weak,humble-amd64 humble-arm64
+libgts-0.7-5t64,0.7.6+darcs121130-5.2build1,deb,LGPL-2.0-or-later,weak,jazzy-amd64 jazzy-arm64
+libgvc6,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+libgvc6,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libgvc7,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libgvplugin-gd8,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libgvplugin-pango8,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libgvpr2,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libgvpr2,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+libgvpr2,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libharfbuzz0b,12.3.2-2,deb,MIT AND Unicode-DFS-2016 AND ISC AND Apache-2.0 AND OFL-1.1 AND Monotype AND CC0-1.0 AND GPL-3.0-or-later AND GPL-2.0-or-later WITH Font exception AND UFL-1.0,strong,lyrical-amd64 lyrical-arm64
+libharfbuzz0b,8.3.0-2build2,deb,MIT AND Unicode-DFS-2016 AND ISC AND Apache-2.0 AND OFL-1.1 AND Monotype AND CC0-1.0 AND GPL-3.0-or-later AND GPL-2.0-or-later WITH Font exception AND UFL-1.0 AND FSFULLR AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND FSFAP AND LGPL-2.1-or-later AND GPL-2.0-or-later WITH LibTool exception AND MIT AND FSFUL,strong,jazzy-amd64 jazzy-arm64
+libheif-plugin-aomdec,1.17.6-1ubuntu4.9,deb,LGPL-3.0-or-later AND MIT AND BSD-4-Clause AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0,strong,jazzy-amd64 jazzy-arm64
+libheif-plugin-aomdec,1.21.2-3ubuntu0.7,deb,LGPL-3.0-or-later AND (LGPL-3.0-or-later AND BSD-2-Clause) AND MIT AND BSD-4-Clause-UC AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0,strong,lyrical-amd64 lyrical-arm64
+libheif1,1.17.6-1ubuntu4.9,deb,LGPL-3.0-or-later AND MIT AND BSD-4-Clause AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0,strong,jazzy-amd64 jazzy-arm64
+libheif1,1.21.2-3ubuntu0.7,deb,LGPL-3.0-or-later AND (LGPL-3.0-or-later AND BSD-2-Clause) AND MIT AND BSD-4-Clause-UC AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0,strong,lyrical-amd64 lyrical-arm64
+libhogweed6,3.7.3-1build2,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,humble-amd64 humble-arm64
+libhogweed6t64,3.10.2-1,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,lyrical-amd64 lyrical-arm64
+libhogweed6t64,3.9.1-2.2build1.1,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,jazzy-amd64 jazzy-arm64
+libhwasan0,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-arm64
+libhwasan0,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libhwasan0,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libidn2-0,2.3.2-2build1,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND Unicode-DFS-2016,strong,humble-amd64 humble-arm64
+libidn2-0,2.3.7-2build1.1,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND Unicode-DFS-2016,strong,jazzy-amd64 jazzy-arm64
+libidn2-0,2.3.8-4build1,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND MIT AND FSFAP AND LGPL-2.1-or-later AND Unicode-DFS-2016,strong,lyrical-amd64 lyrical-arm64
+libimagequant0,4.4.1-1,deb,GPL-3.0-or-later AND CC0-1.0,strong,lyrical-amd64 lyrical-arm64
+libisl23,0.24-2build1,deb,MIT AND BSD-2-Clause AND LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libisl23,0.26-3build1.1,deb,MIT AND BSD-2-Clause AND LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libisl23,0.27-1build1,deb,MIT AND BSD-2-Clause AND LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libitm1,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libitm1,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libitm1,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libjbig0,2.1-3.1ubuntu0.22.04.1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libjbig0,2.1-6.1ubuntu2,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libjbig0,2.1-6.1ubuntu3,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libjpeg-turbo8,2.1.2-0ubuntu1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libjpeg8,8c-2ubuntu10,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libjpeg8,8c-2ubuntu11,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libjpeg8,8c-2ubuntu12,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libk5crypto3,1.19.2-2ubuntu0.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libk5crypto3,1.20.1-6ubuntu2.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libk5crypto3,1.22.1-2ubuntu4.1,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libkeyutils1,1.6.1-2ubuntu3,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libkeyutils1,1.6.3-3build1,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libkeyutils1,1.6.3-6ubuntu3,deb,GPL-2.0-or-later AND LGPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libkmod2,31+20240202-2ubuntu7.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libkmod2,34.2-2ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libkrb5-3,1.19.2-2ubuntu0.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libkrb5-3,1.20.1-6ubuntu2.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libkrb5-3,1.22.1-2ubuntu4.1,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libkrb5support0,1.19.2-2ubuntu0.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libkrb5support0,1.20.1-6ubuntu2.10,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,jazzy-amd64 jazzy-arm64
+libkrb5support0,1.22.1-2ubuntu4.1,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause,strong,lyrical-amd64 lyrical-arm64
+libksba8,1.6.0-2ubuntu0.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libksba8,1.6.6-1build1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libksba8,1.6.7-2build1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+liblab-gamut1,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+liblab-gamut1,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libldap-common,2.6.10+dfsg-1ubuntu5,deb,OLDAP-2.8 AND (FSF-unlimited AND GPL-2.0-or-later WITH Autoconf-exception-3.0) AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND FSF-unlimited AND (GPL-2.0-or-later WITH Libtool exception AND GPL-3.0-or-later WITH Libtool exception AND GPL-3.0-or-later) AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND GPL-2.0-or-later AND (OLDAP-2.8 AND UMich AND F5) AND (OLDAP-2.8 AND UMich) AND (OLDAP-2.8 AND JCG AND UMich) AND (OLDAP-2.8 AND FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND OLDAP-2.8) AND MIT-XC AND NeoSoft-permissive AND BSD-3-Clause AND (OLDAP-2.8 AND BSD-3-Clause) AND (OLDAP-2.8 AND Beerware) AND LicenseRef-public-domain AND (OLDAP-2.8 AND BSD-4-clause-California) AND (OLDAP-2.8 AND BSD-3-clause-variant) AND (OLDAP-2.8 AND Expat-ISC) AND (OLDAP-2.8 AND Expat-UNM) AND (OLDAP-2.8 AND MIT) AND BSD-3-clause-California,strong,lyrical-amd64 lyrical-arm64
+libldap2,2.6.10+dfsg-0ubuntu0.24.04.1,deb,OLDAP-2.8 AND (FSF-unlimited AND GPL-2.0-or-later WITH Autoconf-exception-3.0) AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND FSF-unlimited AND (GPL-2.0-or-later WITH Libtool exception AND GPL-3.0-or-later WITH Libtool exception AND GPL-3.0-or-later) AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND GPL-2.0-or-later AND (OLDAP-2.8 AND UMich AND F5) AND (OLDAP-2.8 AND UMich) AND (OLDAP-2.8 AND JCG AND UMich) AND (OLDAP-2.8 AND FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND OLDAP-2.8) AND MIT-XC AND NeoSoft-permissive AND BSD-3-Clause AND (OLDAP-2.8 AND BSD-3-Clause) AND (OLDAP-2.8 AND Beerware) AND LicenseRef-public-domain AND (OLDAP-2.8 AND BSD-4-clause-California) AND (OLDAP-2.8 AND BSD-3-clause-variant) AND (OLDAP-2.8 AND Expat-ISC) AND (OLDAP-2.8 AND Expat-UNM) AND (OLDAP-2.8 AND MIT) AND BSD-3-clause-California,strong,jazzy-amd64 jazzy-arm64
+libldap2,2.6.10+dfsg-1ubuntu5,deb,OLDAP-2.8 AND (FSF-unlimited AND GPL-2.0-or-later WITH Autoconf-exception-3.0) AND GPL-3.0-or-later WITH Autoconf-exception-3.0 AND FSF-unlimited AND (GPL-2.0-or-later WITH Libtool exception AND GPL-3.0-or-later WITH Libtool exception AND GPL-3.0-or-later) AND GPL-2.0-or-later WITH Autoconf-exception-3.0 AND GPL-2.0-or-later AND (OLDAP-2.8 AND UMich AND F5) AND (OLDAP-2.8 AND UMich) AND (OLDAP-2.8 AND JCG AND UMich) AND (OLDAP-2.8 AND FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND GPL-2.0-or-later WITH Libtool exception) AND (FSF-unlimited AND OLDAP-2.8) AND MIT-XC AND NeoSoft-permissive AND BSD-3-Clause AND (OLDAP-2.8 AND BSD-3-Clause) AND (OLDAP-2.8 AND Beerware) AND LicenseRef-public-domain AND (OLDAP-2.8 AND BSD-4-clause-California) AND (OLDAP-2.8 AND BSD-3-clause-variant) AND (OLDAP-2.8 AND Expat-ISC) AND (OLDAP-2.8 AND Expat-UNM) AND (OLDAP-2.8 AND MIT) AND BSD-3-clause-California,strong,lyrical-amd64 lyrical-arm64
+liblsan0,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+liblsan0,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+liblsan0,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libltdl7,2.4.6-15build2,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libltdl7,2.4.7-7build1,deb,GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,jazzy-amd64 jazzy-arm64
+libltdl7,2.5.4-9,deb,GPL-2.0-or-later AND GFDL-NIV-1.3+,strong,lyrical-amd64 lyrical-arm64
+liblttng-ctl0t64,2.13.11-2.1build4,deb,LGPL-2.1-only AND GPL-2.0-only AND MIT AND LGPL-2.1-or-later AND GPL-3.0-or-later AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+liblttng-ctl0t64,2.14.1-1build1,deb,LGPL-2.1-only AND MIT AND GPL-2.0-only AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-or-later AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+liblttng-ust-common1t64,2.13.7-1.1ubuntu2,deb,LGPL-2.1-only AND MIT,weak,jazzy-amd64 jazzy-arm64
+liblttng-ust-common1t64,2.14.0-1.1,deb,LGPL-2.1-only AND MIT,weak,lyrical-amd64 lyrical-arm64
+liblttng-ust-ctl5t64,2.13.7-1.1ubuntu2,deb,LGPL-2.1-only AND MIT AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-3-Clause AND BSD-2-Clause AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+liblttng-ust-ctl6,2.14.0-1.1,deb,CC-BY-4.0 AND MIT AND BSD-3-Clause AND LGPL-2.1-only AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-2-Clause AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+liblttng-ust-dev,2.13.7-1.1ubuntu2,deb,LGPL-2.1-only AND MIT AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-3-Clause AND BSD-2-Clause AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+liblttng-ust-dev,2.14.0-1.1,deb,CC-BY-4.0 AND MIT AND BSD-3-Clause AND LGPL-2.1-only AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-2-Clause AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+liblttng-ust-python-agent1t64,2.13.7-1.1ubuntu2,deb,LGPL-2.1-only AND MIT AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-3-Clause AND BSD-2-Clause AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+liblttng-ust-python-agent1t64,2.14.0-1.1,deb,CC-BY-4.0 AND MIT AND BSD-3-Clause AND LGPL-2.1-only AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND FSFAP AND BSD-2-Clause AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+liblttng-ust1t64,2.13.7-1.1ubuntu2,deb,LGPL-2.1-only AND MIT,weak,jazzy-amd64 jazzy-arm64
+liblttng-ust1t64,2.14.0-1.1,deb,LGPL-2.1-only AND MIT,weak,lyrical-amd64 lyrical-arm64
+liblz4-1,1.10.0-8,deb,GPL-2.0-or-later AND BSD-2-Clause AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+liblz4-1,1.9.3-2build2,deb,BSD-2-Clause AND GPL-2.0-or-later AND GPL-2.0-only,strong,humble-amd64 humble-arm64
+liblz4-1,1.9.4-1build1.1,deb,BSD-2-Clause AND GPL-2.0-or-later AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+liblz4-dev,1.10.0-8,deb,GPL-2.0-or-later AND BSD-2-Clause AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+liblz4-dev,1.9.4-1build1.1,deb,BSD-2-Clause AND GPL-2.0-or-later AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+liblzma-dev,5.8.3-1ubuntu0.1,deb,0BSD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND FSFULLR AND GPL-3.0-or-later-WITH-Autoconf-exception-macro AND none AND LicenseRef-public-domain AND permissive-nowarranty AND FSFUL,strong,lyrical-amd64 lyrical-arm64
+liblzma5,5.2.5-2ubuntu1.2,deb,LicenseRef-public-domain AND probably-PD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND permissive-fsf AND Autoconf AND GPL-2.0-only AND none AND permissive-nowarranty AND config-h AND noderivs,strong,humble-amd64 humble-arm64
+liblzma5,5.6.1+really5.4.5-1ubuntu0.4,deb,LicenseRef-public-domain AND probably-PD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND permissive-fsf AND Autoconf AND GPL-2.0-only AND none AND permissive-nowarranty AND config-h AND noderivs,strong,jazzy-amd64 jazzy-arm64
+liblzma5,5.8.3-1ubuntu0.1,deb,0BSD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND FSFULLR AND GPL-3.0-or-later-WITH-Autoconf-exception-macro AND none AND LicenseRef-public-domain AND permissive-nowarranty AND FSFUL,strong,lyrical-amd64 lyrical-arm64
+libmount1,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+libmount1,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libmount1,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libmpc3,1.2.1-2build1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libmpc3,1.3.1-1build1.1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libmpc3,1.3.1-3,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libmpfr6,4.1.0-3build3,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libmpfr6,4.2.1-1build1.1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libmpfr6,4.2.2-3,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libnettle8,3.7.3-1build2,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,humble-amd64 humble-arm64
+libnettle8t64,3.10.2-1,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,lyrical-amd64 lyrical-arm64
+libnettle8t64,3.9.1-2.2build1.1,deb,LGPL-3.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-3.0,strong,jazzy-amd64 jazzy-arm64
+libnpth0,1.6-3build2,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libnpth0t64,1.6-3.1build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libnpth0t64,1.8-3build1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libnsl-dev,1.3.0-2build2,deb,LGPL-2.1-only AND LGPL-2.1-or-later AND BSD-3-Clause AND permissive-fsf AND permissive-makefile-in AND permissive-autoconf-m4-no-warranty AND GPL-3+-autoconf-exception AND permissive-configure AND GPL-2+-autoconf-exception AND MIT AND GPL-2+-libtool-exception AND permissive-autoconf-m4,strong,humble-amd64 humble-arm64
+libnsl2,1.3.0-2build2,deb,LGPL-2.1-only AND LGPL-2.1-or-later AND BSD-3-Clause AND permissive-fsf AND permissive-makefile-in AND permissive-autoconf-m4-no-warranty AND GPL-3+-autoconf-exception AND permissive-configure AND GPL-2+-autoconf-exception AND MIT AND GPL-2+-libtool-exception AND permissive-autoconf-m4,strong,humble-amd64 humble-arm64
+libnuma1,2.0.18-1ubuntu0.24.04.1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libnuma1,2.0.19-1build1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+liborocos-kdl-dev,1.5.1-2build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,humble-amd64 humble-arm64
+liborocos-kdl-dev,1.5.1-4build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,jazzy-amd64 jazzy-arm64
+liborocos-kdl-dev,1.5.2-1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,lyrical-amd64 lyrical-arm64
+liborocos-kdl1.5,1.5.1-2build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,humble-amd64 humble-arm64
+liborocos-kdl1.5,1.5.1-4build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,jazzy-amd64 jazzy-arm64
+liborocos-kdl1.5,1.5.2-1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,lyrical-amd64 lyrical-arm64
+libp11-kit0,0.24.0-6ubuntu0.1,deb,BSD-3-Clause AND permissive-like-automake-output AND ISC AND ISC+IBM AND LGPL-2.1-or-later AND Apache-2.0 AND same-as-rest-of-p11kit,weak,humble-amd64 humble-arm64
+libp11-kit0,0.25.3-4ubuntu2.2,deb,BSD-3-Clause AND FSFULLR AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND X11 AND ISC AND customFSFULLRWD AND Apache-2.0 AND LGPL-2.1-or-later AND customFSFUL AND FSFAP,strong,jazzy-amd64 jazzy-arm64
+libp11-kit0,0.26.2-2,deb,BSD-3-Clause AND FSFULLR AND GPL-2.0-or-later WITH Autoconf-data exception AND GPL-3.0-or-later WITH Autoconf-data exception AND X11 AND ISC AND customFSFULLRWD AND LGPL-2.1-or-later AND Apache-2.0 AND FSFAP,strong,lyrical-amd64 lyrical-arm64
+libpam-modules,1.4.0-11ubuntu2.8,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libpam-modules,1.5.3-5ubuntu5.7,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,jazzy-amd64 jazzy-arm64
+libpam-modules,1.7.0-5ubuntu3.2,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,lyrical-amd64 lyrical-arm64
+libpam-modules-bin,1.4.0-11ubuntu2.8,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libpam-modules-bin,1.5.3-5ubuntu5.7,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,jazzy-amd64 jazzy-arm64
+libpam-modules-bin,1.7.0-5ubuntu3.2,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,lyrical-amd64 lyrical-arm64
+libpam-runtime,1.4.0-11ubuntu2.8,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libpam-runtime,1.5.3-5ubuntu5.7,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,jazzy-amd64 jazzy-arm64
+libpam-runtime,1.7.0-5ubuntu3.2,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,lyrical-amd64 lyrical-arm64
+libpam0g,1.4.0-11ubuntu2.8,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+libpam0g,1.5.3-5ubuntu5.7,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,jazzy-amd64 jazzy-arm64
+libpam0g,1.7.0-5ubuntu3.2,deb,BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-tcp_wrappers AND LGPL-2.0-or-later AND LicenseRef-public-domain AND Beerware,strong,lyrical-amd64 lyrical-arm64
+libpango-1.0-0,1.50.6+ds-2ubuntu1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND MPL-1.1 AND MIT AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,humble-amd64 humble-arm64
+libpango-1.0-0,1.52.1+ds-1build1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,jazzy-amd64 jazzy-arm64
+libpango-1.0-0,1.57.0-1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,lyrical-amd64 lyrical-arm64
+libpangocairo-1.0-0,1.50.6+ds-2ubuntu1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND MPL-1.1 AND MIT AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,humble-amd64 humble-arm64
+libpangocairo-1.0-0,1.52.1+ds-1build1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,jazzy-amd64 jazzy-arm64
+libpangocairo-1.0-0,1.57.0-1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,lyrical-amd64 lyrical-arm64
+libpangoft2-1.0-0,1.50.6+ds-2ubuntu1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND MPL-1.1 AND MIT AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,humble-amd64 humble-arm64
+libpangoft2-1.0-0,1.52.1+ds-1build1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,jazzy-amd64 jazzy-arm64
+libpangoft2-1.0-0,1.57.0-1,deb,(LGPL-2.0-or-later AND LGPL-2.1-or-later) AND Example AND LGPL-2.0-or-later AND (LGPL-2.0-or-later AND TCL) AND Unicode-DFS-2016 AND (LGPL-2.0-or-later AND ICU) AND Chromium-BSD-style AND (Apache-2.0 AND Bitstream-Vera AND OFL-1.1),weak,lyrical-amd64 lyrical-arm64
+libpathplan4,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libpathplan4,2.42.2-6ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,humble-amd64 humble-arm64
+libpathplan4,2.42.2-9ubuntu0.1,deb,EPL-1.0 AND MIT AND Zlib AND MIT,weak,jazzy-amd64 jazzy-arm64
+libperl5.34,5.34.0-3ubuntu1.10,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND RRA-KEEP-THIS-NOTICE AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,humble-amd64 humble-arm64
+libperl5.38t64,5.38.2-3.2ubuntu0.7,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,jazzy-amd64 jazzy-arm64
+libperl5.40,5.40.1-7ubuntu0.4,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND Artistic-1.0-Perl AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,lyrical-amd64 lyrical-arm64
+libpkgconf3,1.8.1-2build1,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libpkgconf7,2.5.1-4,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libproc2-0,2:4.0.4-4ubuntu3.3,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libproc2-0,2:4.0.4-9ubuntu1,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libprocps8,2:3.3.17-6ubuntu2.1,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libpython3-dev,3.10.6-1~22.04.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3-dev,3.12.3-0ubuntu2.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3-dev,3.14.3-0ubuntu2,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libpython3-stdlib,3.10.6-1~22.04.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3-stdlib,3.12.3-0ubuntu2.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3-stdlib,3.14.3-0ubuntu2,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libpython3.10,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3.10-dev,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3.10-minimal,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3.10-stdlib,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+libpython3.12-dev,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3.12-minimal,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3.12-stdlib,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3.12t64,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+libpython3.14,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libpython3.14-dev,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libpython3.14-minimal,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libpython3.14-stdlib,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+libquadmath0,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64
+libquadmath0,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64
+libquadmath0,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64
+libreadline8,8.1.2-1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libreadline8t64,8.2-4build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+ AND ISC-no-attribution,strong,jazzy-amd64 jazzy-arm64
+libreadline8t64,8.3-4,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+ AND ISC-no-attribution,strong,lyrical-amd64 lyrical-arm64
+librtmp1,2.4+20151223.gitfa8646d.1-2build4,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+librtmp1,2.4+20151223.gitfa8646d.1-2build7,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+librtmp1,2.4+20151223.gitfa8646d.1-3,deb,GPL-2.0-or-later AND LGPL-2.1-or-later,strong,lyrical-amd64 lyrical-arm64
+libseccomp2,2.5.3-2ubuntu3~22.04.1,deb,LGPL-2.1-only,weak,humble-amd64 humble-arm64
+libseccomp2,2.5.5-1ubuntu3.1,deb,LGPL-2.1-only,weak,jazzy-amd64 jazzy-arm64
+libseccomp2,2.6.0-2ubuntu5,deb,LGPL-2.1-only,weak,lyrical-amd64 lyrical-arm64
+libselinux1,3.3-1build2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libselinux1,3.5-2ubuntu2.1,deb,LicenseRef-public-domain AND GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+libselinux1,3.9-4build1,deb,LicenseRef-public-domain AND GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+libsemanage-common,3.3-1build2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libsemanage-common,3.5-1build5,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libsemanage-common,3.9-1build1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libsemanage2,3.3-1build2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libsemanage2,3.5-1build5,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libsemanage2,3.9-1build1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libsepol2,3.3-1build1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libsepol2,3.5-2build1,deb,LGPL-2.1-or-later AND Zlib AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libsepol2,3.9-2,deb,LGPL-2.1-or-later AND Zlib AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libsframe1,2.42-4ubuntu2.10,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libsframe3,2.46-3ubuntu2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libsmartcols1,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+libsmartcols1,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libsmartcols1,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libss2,1.47.0-2.4~exp1ubuntu4.1,deb,GPL-2.0-only AND LGPL-2.0-only AND BSD-3-Clause AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,jazzy-amd64 jazzy-arm64
+libss2,1.47.2-3ubuntu4,deb,GPL-2.0-only AND MIT AND BSD-3-Clause-Variant AND BSD-3-Clause AND BSD-4-Clause-CMU AND LGPL-2.0-only AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,lyrical-amd64 lyrical-arm64
+libssh-4,0.10.6-2ubuntu0.5,deb,LGPL-2.1-or-later AND LicenseRef-public-domain AND LGPL-2.1-only AND BSD-2-Clause AND BSD-3-Clause,weak,jazzy-amd64 jazzy-arm64
+libssh-4,0.9.6-2ubuntu0.22.04.8,deb,LGPL-2.1-or-later AND LicenseRef-public-domain AND LGPL-2.1-only AND BSD-2-Clause AND BSD-3-Clause,weak,humble-amd64 humble-arm64
+libstdc++-11-dev,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libstdc++-13-dev,13.3.0-6ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libstdc++-15-dev,15.2.0-16ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libsystemd0,249.11-0ubuntu3.23,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libsystemd0,255.4-1ubuntu8.19,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libsystemd0,259.9-0ubuntu0.1,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libtasn1-6,4.18.0-4ubuntu0.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libtasn1-6,4.19.0-3ubuntu0.24.04.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libtasn1-6,4.21.0-2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libthai-data,0.1.29-1build1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libthai-data,0.1.29-2build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libthai-data,0.1.30-1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libthai0,0.1.29-1build1,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+libthai0,0.1.29-2build1,deb,LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+libthai0,0.1.30-1,deb,LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+libtirpc-common,1.3.2-2ubuntu0.1,deb,BSD-3-Clause AND __AUTO_PERMISSIVE__ AND BSD-2-Clause AND BSD-4-Clause AND LGPL-2.1-or-later AND LicenseRef-permissive,weak,humble-amd64 humble-arm64
+libtirpc-dev,1.3.2-2ubuntu0.1,deb,BSD-3-Clause AND __AUTO_PERMISSIVE__ AND BSD-2-Clause AND BSD-4-Clause AND LGPL-2.1-or-later AND LicenseRef-permissive,weak,humble-amd64 humble-arm64
+libtirpc3,1.3.2-2ubuntu0.1,deb,BSD-3-Clause AND __AUTO_PERMISSIVE__ AND BSD-2-Clause AND BSD-4-Clause AND LGPL-2.1-or-later AND LicenseRef-permissive,weak,humble-amd64 humble-arm64
+libtsan0,11.4.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libtsan2,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libtsan2,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libubsan1,12.3.0-1ubuntu1~22.04.3,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,humble-amd64 humble-arm64
+libubsan1,14.2.0-4ubuntu2~24.04.1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,jazzy-amd64 jazzy-arm64
+libubsan1,16-20260322-1ubuntu1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND X11,strong,lyrical-amd64 lyrical-arm64
+libudev1,249.11-0ubuntu3.23,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+libudev1,255.4-1ubuntu8.19,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libudev1,259.9-0ubuntu0.1,deb,LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only WITH Linux-syscall-note exception AND MIT AND LicenseRef-public-domain AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libunistring2,1.0-1,deb,LGPL-3.0-or-later AND FreeSoftware AND GPL-3.0-or-later AND GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later WITH distribution exception AND MIT,strong,humble-amd64 humble-arm64
+libunistring5,1.1-2build1.1,deb,LGPL-3.0-or-later AND FreeSoftware AND GPL-3.0-or-later AND GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-or-later WITH distribution exception AND (GPL-2.0-or-later WITH distribution exception AND MIT AND GPL-2.0-or-later) AND X11,strong,jazzy-amd64 jazzy-arm64
+libunistring5,1.3-2build1,deb,GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.0-or-later AND GFDL-1.3+ AND LGPL-3.0-only AND LGPL-2.1-or-later AND LGPL-3.0-only AND LGPL-2.0-or-later AND BSD-3-Clause AND BSD-3-Clause AND ISC AND Unicode-DFS-2016 AND LicenseRef-public-domain AND FreeSoftware AND GPL-2.0-or-later AND GPL-2.0-or-later WITH distribution exception AND (GPL-2.0-or-later WITH distribution exception AND MIT AND GPL-2.0-or-later) AND X11,strong,lyrical-amd64 lyrical-arm64
+liburcu-dev,0.14.0-3.1build1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND LGPL-2.1-only AND GPL-2.0-only AND MIT AND MIT-MINIMAL AND FSFAP AND GPL-2.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-3.0-or-later WITH Autoconf-2.0~Archive exception AND BSD-2-Clause AND GPL-2.0-only WITH Autoconf-data exception AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+liburcu-dev,0.15.6-1,deb,MIT AND CC-BY-4.0 AND MIT AND LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only AND LGPL-2.1-only AND Expat~Boehm AND FSFAP AND GPL-2.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-3.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-2.0-or-later AND GPL-2.0-only WITH Autoconf-data exception AND BSD-2-Clause AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+liburcu8t64,0.14.0-3.1build1,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT AND LGPL-2.1-only AND GPL-2.0-only AND MIT AND MIT-MINIMAL AND FSFAP AND GPL-2.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-3.0-or-later WITH Autoconf-2.0~Archive exception AND BSD-2-Clause AND GPL-2.0-only WITH Autoconf-data exception AND GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+liburcu8t64,0.15.6-1,deb,MIT AND CC-BY-4.0 AND MIT AND LGPL-2.1-or-later AND CC0-1.0 AND GPL-2.0-only AND LGPL-2.1-only AND Expat~Boehm AND FSFAP AND GPL-2.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-3.0-or-later WITH Autoconf-2.0~Archive exception AND GPL-2.0-or-later AND GPL-2.0-only WITH Autoconf-data exception AND BSD-2-Clause AND GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libuuid1,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+libuuid1,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+libuuid1,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+libxdot4,14.1.2-1ubuntu1,deb,EPL-1.0 AND MIT,weak,lyrical-amd64 lyrical-arm64
+libxxhash-dev,0.8.3-2build1,deb,BSD-2-Clause AND GPL-2.0-or-later AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+libxxhash0,0.8.1-1,deb,BSD-2-Clause AND GPL-2.0-only,strong,humble-amd64 humble-arm64
+libxxhash0,0.8.2-2build1,deb,BSD-2-Clause AND GPL-2.0-or-later AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+libxxhash0,0.8.3-2build1,deb,BSD-2-Clause AND GPL-2.0-or-later AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+libzstd-dev,1.4.8+dfsg-3build1,deb,(BSD-3-Clause AND GPL-2.0-only) AND Zlib AND MIT,strong,humble-amd64 humble-arm64
+libzstd1,1.4.8+dfsg-3build1,deb,(BSD-3-Clause AND GPL-2.0-only) AND Zlib AND MIT,strong,humble-amd64 humble-arm64
+linux-libc-dev,5.15.0-204.214,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+linux-libc-dev,6.8.0-151.151,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+linux-libc-dev,7.0.0-44.44,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+login,1:4.13+dfsg1-4ubuntu3.2,deb,BSD-3-Clause AND GPL-1.0-only AND GPL-2.0-or-later AND LicenseRef-public-domain,strong,jazzy-amd64 jazzy-arm64
+login,1:4.16.0-2+really2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+login,1:4.8.1-2ubuntu2.2,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+login.defs,1:4.17.4-2ubuntu3,deb,BSD-3-Clause AND GPL-1.0-only AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+logsave,1.46.5-2ubuntu1.2,deb,LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+logsave,1.47.0-2.4~exp1ubuntu4.1,deb,GPL-2.0-only AND LGPL-2.0-only AND BSD-3-Clause AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,jazzy-amd64 jazzy-arm64
+logsave,1.47.2-3ubuntu4,deb,GPL-2.0-only AND MIT AND BSD-3-Clause-Variant AND BSD-3-Clause AND BSD-4-Clause-CMU AND LGPL-2.0-only AND Apache-2.0 AND ISC AND MIT-US-export AND Kazlib AND Latex2e AND GPL-2.0-or-later WITH Texinfo exception,strong,lyrical-amd64 lyrical-arm64
+lsb-base,11.1.0ubuntu4,deb,GPL-2.0-only AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+lsb-release,11.1.0ubuntu4,deb,GPL-2.0-only AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+lto-disabled-list,24,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+lto-disabled-list,47,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+lto-disabled-list,79,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+lttng-tools,2.13.11-2.1build4,deb,LGPL-2.1-only AND GPL-2.0-only AND MIT AND LGPL-2.1-or-later AND GPL-3.0-or-later AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+lttng-tools,2.14.1-1build1,deb,LGPL-2.1-only AND MIT AND GPL-2.0-only AND GPL-3.0-or-later AND BSD-3-Clause AND BSL-1.0 AND GPL-2.0-or-later AND BSD-2-Clause,strong,lyrical-amd64 lyrical-arm64
+make,4.3-4.1build1,deb,GPL-3.0-or-later,strong,humble-amd64 humble-arm64
+make,4.3-4.1build2,deb,GPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+make,4.4.1-3,deb,GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+mawk,1.3.4.20200120-3,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+mawk,1.3.4.20240123-1build1,deb,GPL-2.0-only AND X11 AND CC-BY-3.0,strong,jazzy-amd64 jazzy-arm64
+mawk,1.3.4.20260129-1,deb,GPL-2.0-only AND X11 AND CC-BY-3.0,strong,lyrical-amd64 lyrical-arm64
+mount,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+mount,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+mount,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+netbase,6.4,deb,GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+netbase,6.5build1,deb,GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+passwd,1:4.13+dfsg1-4ubuntu3.2,deb,BSD-3-Clause AND GPL-1.0-only AND GPL-2.0-or-later AND LicenseRef-public-domain,strong,jazzy-amd64 jazzy-arm64
+passwd,1:4.17.4-2ubuntu3,deb,BSD-3-Clause AND GPL-1.0-only AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+passwd,1:4.8.1-2ubuntu2.2,deb,GPL-2.0-or-later AND BSD-3-Clause,strong,humble-amd64 humble-arm64
+patch,2.7.6-7build2,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+patch,2.7.6-7build3,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+patch,2.8-2build1,deb,GPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+perl,5.34.0-3ubuntu1.10,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND RRA-KEEP-THIS-NOTICE AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,humble-amd64 humble-arm64
+perl,5.38.2-3.2ubuntu0.7,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,jazzy-amd64 jazzy-arm64
+perl,5.40.1-7ubuntu0.4,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND Artistic-1.0-Perl AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,lyrical-amd64 lyrical-arm64
+perl-base,5.34.0-3ubuntu1.10,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND RRA-KEEP-THIS-NOTICE AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,humble-amd64 humble-arm64
+perl-base,5.38.2-3.2ubuntu0.7,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,jazzy-amd64 jazzy-arm64
+perl-base,5.40.1-7ubuntu0.4,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND Artistic-1.0-Perl AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,lyrical-amd64 lyrical-arm64
+perl-modules-5.34,5.34.0-3ubuntu1.10,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND RRA-KEEP-THIS-NOTICE AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,humble-amd64 humble-arm64
+perl-modules-5.38,5.38.2-3.2ubuntu0.7,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,jazzy-amd64 jazzy-arm64
+perl-modules-5.40,5.40.1-7ubuntu0.4,deb,Artistic-1.0-Perl AND MIT AND Artistic-1.0-Perl AND GPL-3+-WITH-BISON-EXCEPTION AND Unicode-DFS-2016 AND (Artistic-1.0-Perl AND Unicode-DFS-2016) AND BZIP AND Zlib AND Artistic-1.0-Perl AND Artistic-1.0-Perl AND MIT AND FSFAP AND BSD-3-clause-with-weird-numbering AND CC0-1.0 AND Artistic-1.0-Perl AND TEXT-TABS AND (Artistic-1.0-Perl AND BSD-4-clause-POWERDOG) AND (Artistic-1.0-Perl AND BSD-3-clause-GENERIC) AND BSD-3-Clause AND SDBM-PUBLIC-DOMAIN AND DONT-CHANGE-THE-GPL AND Artistic-1.0-Perl AND Artistic-dist AND Artistic-1.0-Perl AND (Artistic-1.0-Perl AND MIT),strong,lyrical-amd64 lyrical-arm64
+pinentry-curses,1.1.1-1build2,deb,GPL-2.0-or-later AND GPL-2.0-only AND X11 AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+pinentry-curses,1.2.1-3ubuntu5,deb,GPL-2.0-or-later AND GPL-2.0-only AND X11 AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+pinentry-curses,1.3.2-3ubuntu1,deb,GPL-2.0-or-later AND GPL-2.0-only AND X11 AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+pkg-config,0.29.2-1ubuntu3,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+pkg-config,1.8.1-2build1,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+pkg-config,2.5.1-4,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+pkgconf,1.8.1-2build1,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+pkgconf,2.5.1-4,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+pkgconf-bin,1.8.1-2build1,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+pkgconf-bin,2.5.1-4,deb,ISC AND BSD-4 AND BSD-2 AND X11 AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+procps,2:3.3.17-6ubuntu2.1,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+procps,2:4.0.4-4ubuntu3.3,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+procps,2:4.0.4-9ubuntu1,deb,LGPL-2.1-or-later AND LGPL-2.0-or-later AND GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+python3,3.10.6-1~22.04.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3,3.12.3-0ubuntu2.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3,3.14.3-0ubuntu2,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3-autocommand,2.2.2-4,deb,LGPL-3.0-or-later,weak,lyrical-amd64 lyrical-arm64
+python3-dev,3.10.6-1~22.04.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3-dev,3.12.3-0ubuntu2.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3-dev,3.14.3-0ubuntu2,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3-distutils,3.10.8-1~22.04,deb,GPL-2.0-or-later AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3-docutils,0.17.1+dfsg-2,deb,LicenseRef-public-domain AND LGPL-2.1-or-later AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND Python-2.1.1 AND GPL-3.0-or-later,strong,humble-amd64 humble-arm64
+python3-docutils,0.20.1+dfsg-3,deb,LicenseRef-public-domain AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND Python-2.1.1 AND GPL-3.0-or-later AND (MIT AND BSD-2-Clause),strong,jazzy-amd64 jazzy-arm64
+python3-docutils,0.22.4+dfsg-1,deb,LicenseRef-public-domain AND BSD-2-Clause AND (BSD-3-Clause AND BSD-2-Clause) AND BSD-3-Clause AND CC0-1.0 AND 0BSD AND GPL-3.0-or-later AND (MIT AND BSD-2-Clause),strong,lyrical-amd64 lyrical-arm64
+python3-empy,3.3.4-2,deb,LGPL-2.1-or-later,weak,humble-amd64 humble-arm64 jazzy-amd64 jazzy-arm64
+python3-flake8-builtins,2.1.0-1,deb,GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+python3-flake8-builtins,3.1.0-1,deb,GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+python3-flake8-deprecated,2.3.0-1,deb,GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+python3-flake8-import-order,0.18.2-2,deb,LGPL-3.0-only,weak,jazzy-amd64 jazzy-arm64
+python3-flake8-import-order,0.19.2-1,deb,LGPL-3.0-only,weak,lyrical-amd64 lyrical-arm64
+python3-lark,1.1.1-1,deb,MIT AND MPL-2.0 AND GPL-2+-with-bootloader-exception,strong,humble-amd64 humble-arm64
+python3-lark,1.1.9-1,deb,MIT AND MPL-2.0 AND GPL-2+-with-bootloader-exception,strong,jazzy-amd64 jazzy-arm64
+python3-lark,1.3.1-1,deb,MIT AND MPL-2.0 AND GPL-2+-with-bootloader-exception,strong,lyrical-amd64 lyrical-arm64
+python3-lib2to3,3.10.8-1~22.04,deb,GPL-2.0-or-later AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3-lxml,4.8.0-1ubuntu0.1,deb,GPL-2.0-or-later AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3-lxml,5.2.1-1ubuntu0.2,deb,GPL-2.0-or-later AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3-lxml,6.0.2-1ubuntu0.1,deb,GPL-2.0-or-later AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3-minimal,3.10.6-1~22.04.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3-minimal,3.12.3-0ubuntu2.1,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3-minimal,3.14.3-0ubuntu2,deb,GPL-2.0-or-later AND MIT AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3-notify2,0.3-4,deb,BSD-3-Clause AND LGPL-2.1-or-later,weak,humble-amd64 humble-arm64
+python3-notify2,0.3-5,deb,BSD-3-Clause AND LGPL-2.1-or-later,weak,jazzy-amd64 jazzy-arm64
+python3-notify2,0.3.1-2,deb,BSD-3-Clause AND LGPL-2.1-or-later,weak,lyrical-amd64 lyrical-arm64
+python3-pathspec,1.0.4-1,deb,MPL-2.0,weak,lyrical-amd64 lyrical-arm64
+python3-pykdl,1.5.1-2build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,humble-amd64 humble-arm64
+python3-pykdl,1.5.1-4build1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,jazzy-amd64 jazzy-arm64
+python3-pykdl,1.5.2-1,deb,LGPL-2.1-or-later AND BSD-2-Clause,weak,lyrical-amd64 lyrical-arm64
+python3-pyparsing,2.4.7-1,deb,MIT AND BSD-2-Clause AND ellis-and-grant AND salvolainen AND GPL-3.0-only AND BSD-3-Clause AND GPL-2.0-only,strong,humble-amd64 humble-arm64
+python3-sip,4.19.25+dfsg-3build1,deb,GPL-2.0-only AND GPL-3.0-only,strong,humble-amd64 humble-arm64
+python3.10,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3.10-dev,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3.10-minimal,3.10.12-1~22.04.18,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,humble-amd64 humble-arm64
+python3.12,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3.12-dev,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3.12-minimal,3.12.3-1ubuntu0.17,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,jazzy-amd64 jazzy-arm64
+python3.14,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3.14-dev,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+python3.14-minimal,3.14.4-1ubuntu0.2,deb,GPL-2.0-or-later AND MIT AND BSD-3-Clause AND PSF-2.0,strong,lyrical-amd64 lyrical-arm64
+readline-common,8.1.2-1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+readline-common,8.2-4build1,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+ AND ISC-no-attribution,strong,jazzy-amd64 jazzy-arm64
+readline-common,8.3-4,deb,GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-NIV-1.3+ AND ISC-no-attribution,strong,lyrical-amd64 lyrical-arm64
+ros-humble-cyclonedds,0.10.5-2jammy.20260226.013234,deb,EPL-2.0,weak,humble-amd64
+ros-humble-cyclonedds,0.10.5-2jammy.20261027.185433,deb,EPL-2.0,weak,humble-arm64
+ros-humble-orocos-kdl-vendor,0.2.5-1jammy.20261027.221407,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,humble-arm64
+ros-humble-orocos-kdl-vendor,0.2.5-1jammy.20261031.174350,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,humble-amd64
+ros-humble-python-orocos-kdl-vendor,0.2.5-1jammy.20261027.222255,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,humble-arm64
+ros-humble-python-orocos-kdl-vendor,0.2.5-1jammy.20261031.174843,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,humble-amd64
+ros-humble-uncrustify-vendor,2.0.2-2jammy.20261027.212437,deb,Apache-2.0 AND GPL-2.0-only,strong,humble-arm64
+ros-humble-uncrustify-vendor,2.0.2-2jammy.20261031.125121,deb,Apache-2.0 AND GPL-2.0-only,strong,humble-amd64
+ros-jazzy-cyclonedds,0.10.5-1noble.20260225.142613,deb,EPL-2.0,weak,jazzy-amd64
+ros-jazzy-cyclonedds,0.10.5-1noble.20260305.204044,deb,EPL-2.0,weak,jazzy-arm64
+ros-jazzy-liblz4-vendor,0.26.11-1noble.20260603.150356,deb,Apache-2.0 AND BSD-3-Clause AND GPL-2.0-only,strong,jazzy-amd64
+ros-jazzy-liblz4-vendor,0.26.11-1noble.20261026.194315,deb,Apache-2.0 AND BSD-3-Clause AND GPL-2.0-only,strong,jazzy-arm64
+ros-jazzy-orocos-kdl-vendor,0.5.2-1noble.20260603.150813,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,jazzy-amd64
+ros-jazzy-orocos-kdl-vendor,0.5.2-1noble.20261026.191537,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,jazzy-arm64
+ros-jazzy-python-orocos-kdl-vendor,0.5.2-1noble.20260603.151028,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,jazzy-amd64
+ros-jazzy-python-orocos-kdl-vendor,0.5.2-1noble.20261026.195807,deb,Apache-2.0 AND LGPL-2.1-or-later,weak,jazzy-arm64
+ros-jazzy-uncrustify-vendor,3.0.1-1noble.20260225.230730,deb,Apache-2.0 AND GPL-2.0-only,strong,jazzy-amd64
+ros-jazzy-uncrustify-vendor,3.0.1-1noble.20261026.202148,deb,Apache-2.0 AND GPL-2.0-only,strong,jazzy-arm64
+ros-lyrical-cyclonedds,11.0.1-4resolute.20260728.175307,deb,EPL-2.0,weak,lyrical-amd64
+ros-lyrical-cyclonedds,11.0.1-4resolute.20260728.233220,deb,EPL-2.0,weak,lyrical-arm64
+ros-lyrical-uncrustify-vendor,3.2.0-3resolute.20260728.171306,deb,Apache-2.0 AND GPL-2.0-only,strong,lyrical-arm64
+ros-lyrical-uncrustify-vendor,3.2.0-3resolute.20260728.210418,deb,Apache-2.0 AND GPL-2.0-only,strong,lyrical-amd64
+rpcsvc-proto,1.4.2-0ubuntu6,deb,BSD-3-Clause AND permissive-fsf AND permissive-makefile-in AND permissive-autoconf-m4-no-warranty AND GPL-3+-autoconf-exception AND permissive-configure AND GPL-2+-autoconf-exception AND MIT AND permissive-autoconf-m4,strong,humble-amd64 humble-arm64
+rpcsvc-proto,1.4.2-0ubuntu7,deb,BSD-3-Clause AND permissive-fsf AND permissive-makefile-in AND permissive-autoconf-m4-no-warranty AND GPL-3+-autoconf-exception AND permissive-configure AND GPL-2+-autoconf-exception AND MIT AND permissive-autoconf-m4,strong,jazzy-amd64 jazzy-arm64
+rpcsvc-proto,1.4.3-1build1,deb,BSD-3-Clause AND permissive-fsf AND permissive-makefile-in AND permissive-autoconf-m4-no-warranty AND GPL-3+-autoconf-exception AND permissive-configure AND GPL-2+-autoconf-exception AND MIT AND permissive-autoconf-m4,strong,lyrical-amd64 lyrical-arm64
+sed,4.8-1ubuntu2.1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+sed,4.9-2ubuntu0.24.04.1,deb,GPL-3.0-or-later AND X11 AND GFDL-NIV-1.3+ AND (GPL-3.0-or-later AND ISC) AND BSD-4-clause-UC AND BSL-1 AND pcre,strong,jazzy-amd64 jazzy-arm64
+sed,4.9-2ubuntu1,deb,GPL-3.0-or-later AND X11 AND GFDL-NIV-1.3+ AND (GPL-3.0-or-later AND ISC) AND BSD-4-clause-UC AND BSL-1 AND pcre,strong,lyrical-amd64 lyrical-arm64
+sensible-utils,0.0.17,deb,GPL-2.0-or-later AND All-permissive AND configure AND installsh,strong,humble-amd64 humble-arm64
+sensible-utils,0.0.22,deb,GPL-2.0-or-later AND All-permissive AND configure AND installsh AND BSD-2-Clause,strong,jazzy-amd64 jazzy-arm64
+sensible-utils,0.0.26build1,deb,GPL-2.0-or-later AND All-permissive AND configure AND installsh,strong,lyrical-amd64 lyrical-arm64
+sgml-base,1.30,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+sgml-base,1.31,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+sgml-base,1.31+nmu1build1,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+sudo-common,1.2ubuntu,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+sysvinit-utils,3.01-1ubuntu1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+sysvinit-utils,3.08-6ubuntu3,deb,GPL-2.0-or-later AND GPL-3.0-only AND GPL-2.0-only,strong,jazzy-amd64 jazzy-arm64
+sysvinit-utils,3.15-5ubuntu1,deb,GPL-2.0-or-later AND GPL-3.0-only AND GPL-2.0-only,strong,lyrical-amd64 lyrical-arm64
+tar,1.34+dfsg-1ubuntu0.1.22.04.6,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+tar,1.35+dfsg-3ubuntu0.4,deb,GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND LGPL-2.1-or-later AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+tar,1.35+dfsg-4ubuntu0.4,deb,GPL-3.0-or-later AND GPL-3.0-or-later WITH Bison-exception-2.2 AND LGPL-2.1-or-later AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+ubuntu-keyring,2021.03.26,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+ubuntu-keyring,2023.11.28.1,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+ubuntu-keyring,2023.11.28.1build1,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+ucf,3.0043,deb,GPL-2.0-only,strong,humble-amd64 humble-arm64
+uncrustify,0.72.0+dfsg1-2,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+uncrustify,0.78.1+dfsg1-1,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+uncrustify,0.78.1+dfsg1-1build1,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+unminimize,0.2.1,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+util-linux,2.37.2-4ubuntu3.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,humble-amd64 humble-arm64
+util-linux,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+util-linux,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+uuid-dev,2.39.3-9ubuntu6.6,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL AND LGPL-3.0-or-later,strong,jazzy-amd64 jazzy-arm64
+uuid-dev,2.41.3-3ubuntu2.2,deb,GPL-2.0-or-later AND GPL-2.0-only AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LicenseRef-public-domain AND BSD-4-Clause AND MIT AND ISC AND BSD-3-Clause AND BSLA AND LGPL-2.0-or-later AND LGPL AND BSD-2-Clause AND LGPL-3.0-or-later,strong,lyrical-amd64 lyrical-arm64
+x11-common,1:7.7+23ubuntu2,deb,GPL-2.0-or-later AND MIT AND X11,strong,humble-amd64 humble-arm64
+x11-common,1:7.7+23ubuntu3,deb,GPL-2.0-or-later AND MIT AND X11,strong,jazzy-amd64 jazzy-arm64
+xml-core,0.18+nmu1,deb,GPL-2.0-or-later,strong,humble-amd64 humble-arm64
+xml-core,0.19,deb,GPL-2.0-or-later,strong,jazzy-amd64 jazzy-arm64
+xml-core,0.19build1,deb,GPL-2.0-or-later,strong,lyrical-amd64 lyrical-arm64
+xz-utils,5.2.5-2ubuntu1.2,deb,LicenseRef-public-domain AND probably-PD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND permissive-fsf AND Autoconf AND GPL-2.0-only AND none AND permissive-nowarranty AND config-h AND noderivs,strong,humble-amd64 humble-arm64
+xz-utils,5.6.1+really5.4.5-1ubuntu0.4,deb,LicenseRef-public-domain AND probably-PD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND permissive-fsf AND Autoconf AND GPL-2.0-only AND none AND permissive-nowarranty AND config-h AND noderivs,strong,jazzy-amd64 jazzy-arm64
+xz-utils,5.8.3-1ubuntu0.1,deb,0BSD AND GPL-2.0-or-later AND LGPL-2.1-or-later AND FSFULLR AND GPL-3.0-or-later-WITH-Autoconf-exception-macro AND none AND LicenseRef-public-domain AND permissive-nowarranty AND FSFUL,strong,lyrical-amd64 lyrical-arm64

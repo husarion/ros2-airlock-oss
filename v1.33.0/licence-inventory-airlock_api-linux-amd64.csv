@@ -1,0 +1,6 @@
+component,version,kind,licence,chosen,copyleft,linkage,copyright,source
+gcc,15.2.0-r5,apk,GPL-2.0-or-later AND LGPL-2.1-or-later,GPL-3.0-or-later WITH GCC-exception-3.1,exception,client-static,"Copyright (C) Free Software Foundation, Inc.",/lib/apk/db/installed
+libgcc-static,15.2.0-r5,apk,GPL-2.0-or-later AND LGPL-2.1-or-later,GPL-3.0-or-later WITH GCC-exception-3.1,exception,client-static,"Copyright (C) Free Software Foundation, Inc.",/lib/apk/db/installed
+libstdc++-dev,15.2.0-r5,apk,GPL-2.0-or-later AND LGPL-2.1-or-later,GPL-3.0-or-later WITH GCC-exception-3.1,exception,client-static,"Copyright (C) Free Software Foundation, Inc.",/lib/apk/db/installed
+musl-dev,1.2.6-r3,apk,MIT,MIT,none,client-static,"Copyright (C) 2005-2020 Rich Felker, et al.",/lib/apk/db/installed
+yaml-cpp,0.9.0,vendored,MIT,MIT,none,client-static,Copyright (c) 2008-2015 Jesse Beder,vendor/yaml-cpp
