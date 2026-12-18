@@ -1,0 +1,14 @@
+{
+ "version": "1.33.1",
+ "date": "2026-12-18",
+ "inventories": [
+  "airlock_api-linux-amd64",
+  "airlock_api-linux-arm64",
+  "humble-amd64",
+  "humble-arm64",
+  "jazzy-amd64",
+  "jazzy-arm64",
+  "lyrical-amd64",
+  "lyrical-arm64"
+ ]
+}

@@ -26,4 +26,5 @@ Every image also carries its attributions, licence texts, inventory and offer un
 
 | Release | Released | Inventories |
 | -- | -- | -- |
+| [1.33.1](v1.33.1/) | 2026-12-18 | 8 |
 | [1.33.0](v1.33.0/) | 2026-12-15 | 8 |
